@@ -54,3 +54,6 @@ Thumbs.db
 target/
 dbt_ecommerce/logs/
 dbt_ecommerce/target/
+
+include/.dbt/.user.yml
+ecommerce-project/include/.dbt/profiles.yml
